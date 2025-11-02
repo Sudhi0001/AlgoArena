@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreeJunx - Healthy Food Delivery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <h1>🥗 FreeJunx</h1>
+                    <p class="tagline">Healthy Food, Reasonable Price</p>
+                </div>
+                <div class="nav-links">
+                    <a href="index.html" class="active">Home</a>
+                    <a href="orders.html">My Orders</a>
+                    <a href="cart.html" class="cart-link">
+                        🛒 Cart <span class="cart-badge" id="cartBadge">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Welcome to FreeJunx</h2>
+                <p>Fresh, Healthy, and Delicious Food at Reasonable Prices</p>
+                <a href="#categories" class="btn btn-primary">Order Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <h2 class="section-title">Our Categories</h2>
+            <div class="category-grid">
+                <div class="category-card" onclick="filterProducts('burger')">
+                    <div class="category-icon">🍔</div>
+                    <h3>Burgers</h3>
+                    <p>Juicy and delicious burgers</p>
+                </div>
+                <div class="category-card" onclick="filterProducts('salad')">
+                    <div class="category-icon">🥗</div>
+                    <h3>Salads</h3>
+                    <p>Fresh and healthy salads</p>
+                </div>
+                <div class="category-card" onclick="filterProducts('rice')">
+                    <div class="category-icon">🍚</div>
+                    <h3>Rice Bowls</h3>
+                    <p>Hearty rice bowl meals</p>
+                </div>
+                <div class="category-card" onclick="filterProducts('beverage')">
+                    <div class="category-icon">🥤</div>
+                    <h3>Beverages</h3>
+                    <p>Refreshing drinks</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <div class="container">
+            <div class="products-header">
+                <h2 class="section-title">Our Menu</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" onclick="filterProducts('all')">All</button>
+                    <button class="filter-btn" onclick="filterProducts('burger')">Burgers</button>
+                    <button class="filter-btn" onclick="filterProducts('salad')">Salads</button>
+                    <button class="filter-btn" onclick="filterProducts('rice')">Rice Bowls</button>
+                    <button class="filter-btn" onclick="filterProducts('beverage')">Beverages</button>
+                </div>
+            </div>
+            <div class="product-grid" id="productGrid">
+                <!-- Products will be loaded here dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🥗 FreeJunx</h3>
+                    <p>Healthy food at reasonable prices</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="orders.html">My Orders</a>
+                    <a href="cart.html">Cart</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📞 +1 234 567 8900</p>
+                    <p>📧 info@freejunx.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Admin Access</h4>
+                    <a href="admin.html">Admin Dashboard</a>
+                    <a href="rider.html">Rider Portal</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FreeJunx. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
